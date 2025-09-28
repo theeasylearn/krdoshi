@@ -1,0 +1,50 @@
+https://maatarafoundation.org/
+------------------------------------
+multiple website
+different domain 
+same/different content
+different design 
+admin panel
+pages
+	Home
+	Mission & Vision
+	About us
+	About Director
+	Projects
+		Past Project 
+		ongoing project
+			Work progess 
+				title 
+				Date
+				description
+				photos
+				Videos
+		Future project 
+	Certificate
+	Gallary (with title & detail)
+	Audit reports
+	Contact us
+	Activity 
+		Provide download
+	Bulk Email Message
+
+25000
+
+source
+
+1) https://themewagon.com/themes/free-bootstrap-5-html-css-nonprofit-website-template-chariteam/
+2) download  
+3) free
+4) free 
+5) free 
+
+demo
+----------
+
+1) https://themewagon.github.io/chariteam/about.html
+2) https://ctrlthemes.com/html/palas/index_04.html
+3) https://themewagon.github.io/iStudio/
+4) https://demo.graygrids.com/themes/massive/index1.html
+5) https://demo.graygrids.com/themes/mea/index.html
+	
+	
