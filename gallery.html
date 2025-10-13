@@ -354,14 +354,16 @@
                 }, 10);
 
                 // Navigation arrow click events
-                prevArrow.addEventListener('click', () => {
+                prevArrow.addEventListener('click', (e) => {
+                    e.stopPropagation(); // Prevent closing image on arrow click
                     if (index > 0) {
                         showImage(index - 1);
                         currentIndex = index - 1;
                     }
                 });
 
-                nextArrow.addEventListener('click', () => {
+                nextArrow.addEventListener('click', (e) => {
+                    e.stopPropagation(); // Prevent closing image on arrow click
                     if (index < images.length - 1) {
                         showImage(index + 1);
                         currentIndex = index + 1;
@@ -388,7 +390,7 @@
                 });
             });
 
-            // Escape key event
+            // Keyboard events
             document.addEventListener('keydown', (e) => {
                 if (e.key === 'Escape' && currentIndex !== -1) {
                     closeFullScreen();
