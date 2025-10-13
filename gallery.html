@@ -42,6 +42,14 @@
             background: rgba(0, 0, 0, 0.9);
             z-index: 1000;
             cursor: pointer;
+            transform: scale(0.8);
+            opacity: 0;
+            transition: transform 0.3s ease, opacity 0.3s ease;
+        }
+
+        .fullscreen-img.show {
+            transform: scale(1);
+            opacity: 1;
         }
 
         .fullscreen-caption {
@@ -54,6 +62,32 @@
             padding: 10px;
             border-radius: 5px;
             z-index: 1001;
+        }
+
+        .nav-arrow {
+            position: fixed;
+            top: 50%;
+            transform: translateY(-50%);
+            color: white;
+            font-size: 2rem;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            z-index: 1001;
+            user-select: none;
+        }
+
+        .nav-arrow.prev {
+            left: 20px;
+        }
+
+        .nav-arrow.next {
+            right: 20px;
+        }
+
+        .nav-arrow:hover {
+            background: rgba(0, 0, 0, 0.8);
         }
     </style>
 </head>
@@ -105,7 +139,6 @@
                     <a href="activity.html" class="nav-item nav-link">Activity</a>
                     <a href="contact.html" class="nav-item nav-link">Contact Us</a>
                 </div>
-
             </div>
         </nav>
     </div>
@@ -120,16 +153,16 @@
 
     <div class="container py-5">
         <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
-
             <!-- Repeated gallery items -->
-            <div class="col wow fadeIn" data-wow-delay="0.3s"> <div class="card border-0" data-wow-delay="0.3s">
+            <div class="col wow fadeIn" data-wow-delay="0.3s">
+                <div class="card border-0">
                     <img src="img/gallary/blood donation camp.jpg" class="gallery-img img-thumbnail shadow"
                         alt="Blood Donation Camp" data-full-img="img/gallary/blood donation camp.jpg"
                         data-caption="Blood Donation Camp">
                     <div class="caption">Blood Donation Camp</div>
                 </div>
             </div>
-            <div class="col  wow fadeIn" data-wow-delay="0.3s">
+            <div class="col wow fadeIn" data-wow-delay="0.3s">
                 <div class="card border-0">
                     <img src="img/gallary/fitness program.jpg" class="gallery-img img-thumbnail shadow"
                         alt="Fitness Program" data-full-img="img/gallary/fitness program.jpg"
@@ -137,14 +170,14 @@
                     <div class="caption">Fitness Program</div>
                 </div>
             </div>
-            <div class="col  wow fadeIn" data-wow-delay="0.3s">
+            <div class="col wow fadeIn" data-wow-delay="0.3s">
                 <div class="card border-0">
                     <img src="img/gallary/flag hosting.jpg" class="gallery-img img-thumbnail shadow" alt="Flag Hosting"
                         data-full-img="img/gallary/flag hosting.jpg" data-caption="Flag Hosting">
                     <div class="caption">Flag Hosting</div>
                 </div>
             </div>
-            <div class="col  wow fadeIn" data-wow-delay="0.3s">
+            <div class="col wow fadeIn" data-wow-delay="0.3s">
                 <div class="card border-0">
                     <img src="img/gallary/food distribution to poor.jpg" class="gallery-img img-thumbnail shadow"
                         alt="Food Distribution to Poor" data-full-img="img/gallary/food distribution to poor.jpg"
@@ -152,14 +185,14 @@
                     <div class="caption">Food Distribution to Poor</div>
                 </div>
             </div>
-            <div class="col  wow fadeIn" data-wow-delay="0.3s">
+            <div class="col wow fadeIn" data-wow-delay="0.3s">
                 <div class="card border-0">
                     <img src="img/gallary/helping poor.jpg" class="gallery-img img-thumbnail shadow" alt="Helping Poor"
                         data-full-img="img/gallary/helping poor.jpg" data-caption="Helping Poor">
                     <div class="caption">Helping Poor</div>
                 </div>
             </div>
-            <div class="col  wow fadeIn" data-wow-delay="0.3s">
+            <div class="col wow fadeIn" data-wow-delay="0.3s">
                 <div class="card border-0">
                     <img src="img/gallary/independence day celbration.jpg" class="gallery-img img-thumbnail shadow"
                         alt="Independence Day Celebration" data-full-img="img/gallary/independence day celbration.jpg"
@@ -167,7 +200,7 @@
                     <div class="caption">Independence Day Celebration</div>
                 </div>
             </div>
-            <div class="col  wow fadeIn" data-wow-delay="0.3s">
+            <div class="col wow fadeIn" data-wow-delay="0.3s">
                 <div class="card border-0">
                     <img src="img/gallary/industrial visit.jpg" class="gallery-img img-thumbnail shadow"
                         alt="Industrial Visit" data-full-img="img/gallary/industrial visit.jpg"
@@ -175,21 +208,21 @@
                     <div class="caption">Industrial Visit</div>
                 </div>
             </div>
-            <div class="col  wow fadeIn" data-wow-delay="0.3s">
+            <div class="col wow fadeIn" data-wow-delay="0.3s">
                 <div class="card border-0">
                     <img src="img/gallary/NSS Activity.jpg" class="gallery-img img-thumbnail shadow" alt="NSS Activity"
                         data-full-img="img/gallary/NSS Activity.jpg" data-caption="NSS Activity">
                     <div class="caption">NSS Activity</div>
                 </div>
             </div>
-            <div class="col  wow fadeIn" data-wow-delay="0.3s">
+            <div class="col wow fadeIn" data-wow-delay="0.3s">
                 <div class="card border-0">
                     <img src="img/gallary/NSS UNIT.jpg" class="gallery-img img-thumbnail shadow" alt="NSS Unit"
                         data-full-img="img/gallary/NSS UNIT.jpg" data-caption="NSS Unit">
                     <div class="caption">NSS Unit</div>
                 </div>
             </div>
-            <div class="col  wow fadeIn" data-wow-delay="0.3s">
+            <div class="col wow fadeIn" data-wow-delay="0.3s">
                 <div class="card border-0">
                     <img src="img/gallary/swchtaa abhiyan.jpg" class="gallery-img img-thumbnail shadow"
                         alt="Swachhta Abhiyan" data-full-img="img/gallary/swchtaa abhiyan.jpg"
@@ -197,7 +230,7 @@
                     <div class="caption">Swachhta Abhiyan</div>
                 </div>
             </div>
-            <div class="col  wow fadeIn" data-wow-delay="0.3s">
+            <div class="col wow fadeIn" data-wow-delay="0.3s">
                 <div class="card border-0">
                     <img src="img/gallary/woman empowerment.jpg" class="gallery-img img-thumbnail shadow"
                         alt="Woman Empowerment" data-full-img="img/gallary/woman empowerment.jpg"
@@ -205,7 +238,7 @@
                     <div class="caption">Woman Empowerment</div>
                 </div>
             </div>
-            <div class="col  wow fadeIn" data-wow-delay="0.3s">
+            <div class="col wow fadeIn" data-wow-delay="0.3s">
                 <div class="card border-0">
                     <img src="img/gallary/womens training program.jpg" class="gallery-img img-thumbnail shadow"
                         alt="Womens Training Program" data-full-img="img/gallary/womens training program.jpg"
@@ -213,9 +246,9 @@
                     <div class="caption">Womens Training Program</div>
                 </div>
             </div>
-
         </div>
     </div>
+
     <div class="container-fluid bg-dark text-white-50 footer mt-5 pt-5 wow fadeIn" data-wow-delay="0.3s">
         <div class="container py-5">
             <div class="row g-5">
@@ -255,14 +288,12 @@
                         &copy; <a href="#">K.R. Doshi Trust</a>, All Right Reserved.
                     </div>
                     <div class="col-md-6 text-center text-md-end">
-                        <!--/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. If you'd like to use the template without the footer author’s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. ***/-->
                         Developed By <a href="https://htmlcodex.com">easylearn academy</a>
                     </div>
                 </div>
             </div>
         </div>
     </div>
-
 
     <!-- Bootstrap JS and dependencies -->
     <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
@@ -273,35 +304,101 @@
     <script src="lib/waypoints/waypoints.min.js"></script>
     <script src="lib/owlcarousel/owl.carousel.min.js"></script>
     <script src="lib/parallax/parallax.min.js"></script>
-
-    <!-- Template Javascript -->
     <script src="js/main.js"></script>
     <script>
         document.addEventListener('DOMContentLoaded', function () {
             new WOW().init();
-        });
-    </script>
-    <script src="js/main.js"></script>
-    <script>
-        document.querySelectorAll('.gallery-img').forEach(img => {
-            img.addEventListener('click', function () {
+
+            const images = Array.from(document.querySelectorAll('.gallery-img'));
+            let currentIndex = -1;
+            let fullImg = null;
+            let caption = null;
+            let prevArrow = null;
+            let nextArrow = null;
+
+            function showImage(index) {
+                // Remove existing full-screen elements if they exist
+                if (fullImg) fullImg.remove();
+                if (caption) caption.remove();
+                if (prevArrow) prevArrow.remove();
+                if (nextArrow) nextArrow.remove();
+
                 // Create full-screen image
-                const fullImg = document.createElement('img');
-                fullImg.src = this.getAttribute('data-full-img');
+                fullImg = document.createElement('img');
+                fullImg.src = images[index].getAttribute('data-full-img');
                 fullImg.className = 'fullscreen-img';
                 document.body.appendChild(fullImg);
 
                 // Create caption
-                const caption = document.createElement('div');
-                caption.textContent = this.getAttribute('data-caption');
+                caption = document.createElement('div');
+                caption.textContent = images[index].getAttribute('data-caption');
                 caption.className = 'fullscreen-caption';
                 document.body.appendChild(caption);
 
-                // Remove image and caption on click
-                fullImg.addEventListener('click', () => {
-                    fullImg.remove();
-                    caption.remove();
+                // Create navigation arrows
+                prevArrow = document.createElement('div');
+                prevArrow.innerHTML = '<i class="fas fa-chevron-left"></i>';
+                prevArrow.className = 'nav-arrow prev';
+                prevArrow.style.display = index === 0 ? 'none' : 'block';
+                document.body.appendChild(prevArrow);
+
+                nextArrow = document.createElement('div');
+                nextArrow.innerHTML = '<i class="fas fa-chevron-right"></i>';
+                nextArrow.className = 'nav-arrow next';
+                nextArrow.style.display = index === images.length - 1 ? 'none' : 'block';
+                document.body.appendChild(nextArrow);
+
+                // Trigger zoom-in effect
+                setTimeout(() => {
+                    fullImg.classList.add('show');
+                }, 10);
+
+                // Navigation arrow click events
+                prevArrow.addEventListener('click', () => {
+                    if (index > 0) {
+                        showImage(index - 1);
+                        currentIndex = index - 1;
+                    }
                 });
+
+                nextArrow.addEventListener('click', () => {
+                    if (index < images.length - 1) {
+                        showImage(index + 1);
+                        currentIndex = index + 1;
+                    }
+                });
+
+                // Close on image click
+                fullImg.addEventListener('click', closeFullScreen);
+            }
+
+            function closeFullScreen() {
+                if (fullImg) fullImg.remove();
+                if (caption) caption.remove();
+                if (prevArrow) prevArrow.remove();
+                if (nextArrow) nextArrow.remove();
+                currentIndex = -1;
+            }
+
+            // Image click event
+            images.forEach((img, index) => {
+                img.addEventListener('click', () => {
+                    currentIndex = index;
+                    showImage(index);
+                });
+            });
+
+            // Escape key event
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && currentIndex !== -1) {
+                    closeFullScreen();
+                } else if (e.key === 'ArrowLeft' && currentIndex > 0) {
+                    showImage(currentIndex - 1);
+                    currentIndex--;
+                } else if (e.key === 'ArrowRight' && currentIndex < images.length - 1) {
+                    showImage(currentIndex + 1);
+                    currentIndex++;
+                }
             });
         });
     </script>
