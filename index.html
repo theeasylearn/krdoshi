@@ -29,11 +29,11 @@
         }
 
         .icon-container {
-            background-color:bisque;
+            background-color: bisque;
             padding: 10px;
             text-align: center;
             font-size: 4rem;
-            color:brown;
+            color: brown;
             height: 100px;
             display: flex;
             align-items: center;
@@ -69,6 +69,56 @@
             .card {
                 min-height: auto;
             }
+        }
+
+        /* Parallax container using Bootstrap classes */
+        .parallax {
+            /* The image used */
+            background-image: url('img/gallary/womens training program.jpg');
+
+            /* Full height */
+            min-height: 50vh;
+
+            /* Create the parallax scrolling effect */
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+
+            /* Flexbox for centering content */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .parallax::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            background-color: rgba(0, 0, 0, 0.5);
+            z-index: 1;
+        }
+
+        .parallax-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            color: white;
+        }
+
+        .parallax-content h1 {
+            font-size: 3.5rem;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .parallax-content p {
+            font-size: 1.2rem;
+            margin-top: 20px;
         }
     </style>
 </head>
@@ -209,7 +259,8 @@
                                 to empowering
                                 communities through impactful initiatives like tree plantation, health awareness, and
                                 skill training for women.</p>
-                            <span class="text-primary fs-5 fw-bold border-bottom pb-2">DR. K. R. DOSHI TRUST – BHAVNAGAR</span>
+                            <span class="text-primary fs-5 fw-bold border-bottom pb-2">DR. K. R. DOSHI TRUST –
+                                BHAVNAGAR</span>
                         </div>
                         <p class="mb-5 fs-5 text-justify">Our programs focus on sustainability, health, education, and
                             empowerment,
@@ -316,7 +367,8 @@
                                         <i class="fas fa-globe"></i>
                                     </div>
                                     <div class="card-body text-center mt-3">
-                                        <h6 class="fs-5 fw-bold border-bottom pb-2">Seminar on Sustainable Development</h6>
+                                        <h6 class="fs-5 fw-bold border-bottom pb-2">Seminar on Sustainable Development
+                                        </h6>
                                         <div class="text-muted">Resource Management</div>
                                         <p class="mt-3 fs-5">Discussing renewable energy and sustainable practices for
                                             rural development.</p>
@@ -402,7 +454,8 @@
                                         <i class="fas fa-user-md"></i>
                                     </div>
                                     <div class="card-body text-center mt-3">
-                                        <h6 class="fs-5 fw-bold border-bottom pb-2">Medical Camps for Kidney Patients</h6>
+                                        <h6 class="fs-5 fw-bold border-bottom pb-2">Medical Camps for Kidney Patients
+                                        </h6>
                                         <div class="text-muted">Healthcare</div>
                                         <p class="mt-3 fs-5">Conducted 31 camps for kidney health screenings in
                                             underserved areas.</p>
@@ -443,7 +496,185 @@
         </div>
     </section>
     <!-- content -->
+    <section id="home" class="parallax">
+        <div class="parallax-content">
+            <h1 class="display-3">Transforming Lives in Gujarat</h1>
+            <p class="lead"> Transforming lives through education, healthcare, and empowerment in Gujarat. </p>
+        </div>
+    </section>
 
+    <section class="py-5" style="background-color: #FFF0E6;">
+        <div class="container-fluid">
+            <div class="row justify-content-center text-center">
+                <div class="col-lg-8 col-xxl-7">
+                    <h2 class="text-center my-3 fw-bold">Our Gallery</h2>
+                </div>
+            </div>
+            <div class="carousel slide pointer-event" data-bs-ride="carousel" id="galleryCarousel"
+                data-bs-interval="3000">
+                <div class="carousel-inner">
+                    <!-- Slide 1: First 3 images -->
+                    <div class="carousel-item active">
+                        <div class="row g-5">
+                            <div class="col-md-4 h-100">
+                                <div class="card border-0 rounded-0 shadow mb-4 mb-md-0">
+                                    <img src="img/gallary/blood donation camp.jpg" class="card-img-top"
+                                        alt="Blood Donation Camp" style="height: 250px; object-fit: cover;">
+                                    <div class="card-body text-center">
+                                        <h6 class="fs-5 fw-bold border-bottom pb-2">Blood Donation Camp</h6>
+                                        <p class="mt-3 fs-6">Organizing life-saving blood donation drives for community
+                                            health.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 h-100">
+                                <div class="card border-0 rounded-0 shadow mb-4 mb-md-0">
+                                    <img src="img/gallary/fitness program.jpg" class="card-img-top"
+                                        alt="Fitness Program" style="height: 250px; object-fit: cover;">
+                                    <div class="card-body text-center">
+                                        <h6 class="fs-5 fw-bold border-bottom pb-2">Fitness Program</h6>
+                                        <p class="mt-3 fs-6">Promoting health and wellness through fitness initiatives.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 h-100">
+                                <div class="card border-0 rounded-0 shadow mb-4 mb-md-0">
+                                    <img src="img/gallary/flag hosting.jpg" class="card-img-top" alt="Flag Hoisting"
+                                        style="height: 250px; object-fit: cover;">
+                                    <div class="card-body text-center">
+                                        <h6 class="fs-5 fw-bold border-bottom pb-2">Flag Hoisting</h6>
+                                        <p class="mt-3 fs-6">Celebrating national pride with flag hoisting ceremonies.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 2: Next 3 images -->
+                    <div class="carousel-item">
+                        <div class="row g-5">
+                            <div class="col-md-4 h-100">
+                                <div class="card border-0 rounded-0 shadow mb-4 mb-md-0">
+                                    <img src="img/gallary/food distribution to poor.jpg" class="card-img-top"
+                                        alt="Food Distribution" style="height: 250px; object-fit: cover;">
+                                    <div class="card-body text-center">
+                                        <h6 class="fs-5 fw-bold border-bottom pb-2">Food Distribution</h6>
+                                        <p class="mt-3 fs-6">Providing essential food aid to underprivileged families.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 h-100">
+                                <div class="card border-0 rounded-0 shadow mb-4 mb-md-0">
+                                    <img src="img/gallary/helping poor.jpg" class="card-img-top" alt="Helping the Poor"
+                                        style="height: 250px; object-fit: cover;">
+                                    <div class="card-body text-center">
+                                        <h6 class="fs-5 fw-bold border-bottom pb-2">Helping the Poor</h6>
+                                        <p class="mt-3 fs-6">Extending support and resources to needy communities.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 h-100">
+                                <div class="card border-0 rounded-0 shadow mb-4 mb-md-0">
+                                    <img src="img/gallary/independence day celbration.jpg" class="card-img-top"
+                                        alt="Independence Day Celebration" style="height: 250px; object-fit: cover;">
+                                    <div class="card-body text-center">
+                                        <h6 class="fs-5 fw-bold border-bottom pb-2">Independence Day</h6>
+                                        <p class="mt-3 fs-6">Commemorating freedom with patriotic events and activities.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 3: Next 3 images -->
+                    <div class="carousel-item">
+                        <div class="row g-5">
+                            <div class="col-md-4 h-100">
+                                <div class="card border-0 rounded-0 shadow mb-4 mb-md-0">
+                                    <img src="img/gallary/industrial visit.jpg" class="card-img-top"
+                                        alt="Industrial Visit" style="height: 250px; object-fit: cover;">
+                                    <div class="card-body text-center">
+                                        <h6 class="fs-5 fw-bold border-bottom pb-2">Industrial Visit</h6>
+                                        <p class="mt-3 fs-6">Educational tours to industries for practical learning.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 h-100">
+                                <div class="card border-0 rounded-0 shadow mb-4 mb-md-0">
+                                    <img src="img/gallary/NSS Activity.jpg" class="card-img-top" alt="NSS Activity"
+                                        style="height: 250px; object-fit: cover;">
+                                    <div class="card-body text-center">
+                                        <h6 class="fs-5 fw-bold border-bottom pb-2">NSS Activity</h6>
+                                        <p class="mt-3 fs-6">Community service through National Service Scheme programs.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 h-100">
+                                <div class="card border-0 rounded-0 shadow mb-4 mb-md-0">
+                                    <img src="img/gallary/NSS UNIT.jpg" class="card-img-top" alt="NSS Unit"
+                                        style="height: 250px; object-fit: cover;">
+                                    <div class="card-body text-center">
+                                        <h6 class="fs-5 fw-bold border-bottom pb-2">NSS Unit</h6>
+                                        <p class="mt-3 fs-6">Dedicated unit driving social welfare initiatives.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 4: Last 3 images -->
+                    <div class="carousel-item">
+                        <div class="row g-5">
+                            <div class="col-md-4 h-100">
+                                <div class="card border-0 rounded-0 shadow mb-4 mb-md-0">
+                                    <img src="img/gallary/swchtaa abhiyan.jpg" class="card-img-top"
+                                        alt="Swachhta Abhiyan" style="height: 250px; object-fit: cover;">
+                                    <div class="card-body text-center">
+                                        <h6 class="fs-5 fw-bold border-bottom pb-2">Swachhta Abhiyan</h6>
+                                        <p class="mt-3 fs-6">Cleanliness drives promoting hygiene and sanitation.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 h-100">
+                                <div class="card border-0 rounded-0 shadow mb-4 mb-md-0">
+                                    <img src="img/gallary/woman empowerment.jpg" class="card-img-top"
+                                        alt="Woman Empowerment" style="height: 250px; object-fit: cover;">
+                                    <div class="card-body text-center">
+                                        <h6 class="fs-5 fw-bold border-bottom pb-2">Woman Empowerment</h6>
+                                        <p class="mt-3 fs-6">Programs empowering women through skills and rights.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 h-100">
+                                <div class="card border-0 rounded-0 shadow mb-4 mb-md-0">
+                                    <img src="img/gallary/womens training program.jpg" class="card-img-top"
+                                        alt="Women's Training Program" style="height: 250px; object-fit: cover;">
+                                    <div class="card-body text-center">
+                                        <h6 class="fs-5 fw-bold border-bottom pb-2">Women's Training</h6>
+                                        <p class="mt-3 fs-6">Skill development training for women's independence.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" data-bs-slide="prev" data-bs-target="#galleryCarousel"
+                    type="button">
+                    <span aria-hidden="true" class="carousel-control-prev-icon"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" data-bs-slide="next" data-bs-target="#galleryCarousel"
+                    type="button">
+                    <span aria-hidden="true" class="carousel-control-next-icon"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    
     <div class="container-fluid bg-dark text-white-50 footer mt-5 pt-5 wow fadeIn" data-wow-delay="0.1s">
         <div class="container py-5">
             <div class="row g-5">
